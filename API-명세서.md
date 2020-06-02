@@ -18,3 +18,6 @@
   "name": "haha"
 }
 ```
+| url | response |
+| --- | --- |
+| `/api/users/{userId}` |  |
