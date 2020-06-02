@@ -5,6 +5,7 @@
 1. [GET `/api/users/{userId}`](#사용자-가져오기)
 2. [GET `/api/users`](#사용자-리스트-가져오기)
 3. [POST `/api/users`](#사용자-회원가입)
+4. [DELETE `/api/users/{userId}`](#사용자-회원탈퇴)
 
 
 ## 사용자 가져오기
@@ -84,3 +85,19 @@ curl --location --request POST 'http://localhost:8080/api/users' \
   exe
 }
 ```
+
+## 사용자 회원탈퇴
+
+| method | url |
+| --- | --- |
+| DELETE | `/api/users/{userId}` |
+
+## Request cURL
+
+```shell script
+curl --location --request DELETE 'http://localhost:8080/api/users/1'
+```
+
+### Request
+
+### Response
