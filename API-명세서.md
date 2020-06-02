@@ -13,8 +13,10 @@
 | --- | --- |
 | GET | `/api/users/{userId}` |
 
-### Request
+### Request cURL
 * curl -X GET http://localhost/api/users/1
+
+### Request
 
 ### Response
 ```json
@@ -31,8 +33,11 @@
 | --- | --- |
 | GET | `/api/users` |
 
-### Request
+### Request cURL
 * curl -X GET http://localhost/api/users
+
+### Request
+
 
 ### Response
 ```json
