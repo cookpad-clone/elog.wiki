@@ -89,6 +89,9 @@ curl --location --request POST 'http://localhost:8080/api/users' \
   "execute": "true"
 }
 ```
+### Response Headers
+
+* Http Status Code: 201
 
 ## 사용자 회원탈퇴
 
