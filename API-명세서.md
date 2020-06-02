@@ -1,7 +1,15 @@
-## API
+# API 명세서
 
-### USER
+## 목차
 
+1. user
+2. board
+
+
+
+## user
+
+### GET 사용자 
 * `/api/users/{userId}`
 * curl -X GET http://localhost/api/users/1
 * Response
