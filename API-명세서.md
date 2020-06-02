@@ -2,22 +2,47 @@
 
 ## 목차
 
-1. user
-2. board
+1. [GET `/api/users/{userId}`](#사용자-가져오기)
+2. [GET `/api/users`](#사용자-리스트-가져오기)
 
 
+## 사용자 가져오기
 
-## user
+| method | url |
+| --- | --- |
+| GET | `/api/users/{userId}` |
 
-### GET 사용자 
-* `/api/users/{userId}`
+### Request
 * curl -X GET http://localhost/api/users/1
-* Response
+
+### Response
 ```json
 {
-  "name": "haha"
+  "data": {
+    "name": "haha"
+  }
 }
 ```
-| url | response |
+
+## 사용자 리스트 가져오기
+
+| method | url |
 | --- | --- |
-| `/api/users/{userId}` |  |
+| GET | `/api/users` |
+
+### Request
+* curl -X GET http://localhost/api/users
+
+### Response
+```json
+{
+  "data": [
+    {
+      "name": "haha"
+    },
+    {
+      "name": "soso"
+    }
+  ]
+}
+```
