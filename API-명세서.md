@@ -17,7 +17,12 @@
 ### Request cURL
 * curl -X GET http://localhost/api/users/1
 
-### Request
+### Request Query
+| Query Name | value | optional | description |
+| --- | --- | --- | --- |
+| sortType | desc | true | 정렬 |
+
+### Request Body
 
 ### Response
 ```json
@@ -37,8 +42,8 @@
 ### Request cURL
 * curl -X GET http://localhost/api/users
 
-### Request
-
+### Request Query
+### Request Body
 
 ### Response
 ```json
@@ -65,14 +70,13 @@
 ```shell script
 curl --location --request POST 'http://localhost:8080/api/users' \
 --header 'Content-Type: application/json' \
---header 'Cookie: Cookie_4=value' \
 --data-raw '{
   "name": "haha"
 }'
 ```
 
-### Request
-
+### Request Query
+### Request Body
 ```
 {
   "name": "haha"
@@ -82,7 +86,7 @@ curl --location --request POST 'http://localhost:8080/api/users' \
 ### Response
 ```
 {
-  exe
+  "execute": "true"
 }
 ```
 
