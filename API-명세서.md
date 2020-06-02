@@ -4,6 +4,7 @@
 
 1. [GET `/api/users/{userId}`](#사용자-가져오기)
 2. [GET `/api/users`](#사용자-리스트-가져오기)
+3. [POST `/api/users`](#사용자-회원가입)
 
 
 ## 사용자 가져오기
@@ -44,5 +45,37 @@
       "name": "soso"
     }
   ]
+}
+```
+
+## 사용자 회원가입
+
+| method | url |
+| --- | --- |
+| POST | `/api/users` |
+
+### Request cURL
+
+```shell script
+curl --location --request POST 'http://localhost:8080/api/users' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: Cookie_4=value' \
+--data-raw '{
+  "name": "haha"
+}'
+```
+
+### Request
+
+```
+{
+  "name": "haha"
+}
+```
+
+### Response
+```
+{
+  exe
 }
 ```
