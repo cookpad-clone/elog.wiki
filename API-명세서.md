@@ -116,7 +116,8 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
 ### Request
 
 ### Response
-```
+
+
 ## 사용자 게시글 리스트 가져오기
 
 | method | url |
