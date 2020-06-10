@@ -1,12 +1,12 @@
 # API 명세서
 
 ## 목차
-1.
+
 1-1. [GET `/api/users/{userId}`](#사용자-가져오기)
 1-2. [GET `/api/users`](#사용자-리스트-가져오기)
 1-3. [POST `/api/users`](#사용자-회원가입)
 1-4. [DELETE `/api/users/{userId}`](#사용자-회원탈퇴)
-2.
+
 2-1. [GET `/api/boards/{userId}`](#사용자-게시글-리스트-가져오기)
 2-2. [GET `/api/boards`](#게시글-리스트-가져오기)
 2-3. [GET `/api/boards/{boardId}`](#게시글-가져오기)
