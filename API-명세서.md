@@ -2,12 +2,17 @@
 
 ## 목차
 
-1. [GET `/api/users/{userId}`](#사용자-가져오기)
-2. [GET `/api/users`](#사용자-리스트-가져오기)
-3. [POST `/api/users`](#사용자-회원가입)
-4. [DELETE `/api/users/{userId}`](#사용자-회원탈퇴)
+1-1. [GET `/api/users/{userId}`](#사용자-가져오기)
+1-2. [GET `/api/users`](#사용자-리스트-가져오기)
+1-3. [POST `/api/users`](#사용자-회원가입)
+1-4. [DELETE `/api/users/{userId}`](#사용자-회원탈퇴)
 
-
+2-1. [GET `/api/boards/{userId}`](#사용자-게시글-리스트-가져오기)
+2-2. [GET `/api/boards`](#게시글-리스트-가져오기)
+2-3. [GET `/api/boards/{boardId}`](#게시글-가져오기)
+2-4. [GET `/api/boards/{postParentId}`](#시리즈-게시글-가져오기)
+2-5. [GET `/api/boards/{postType}`](#종류별-게시글-리스트-가져오기)
+2-6. [POST `/api/boards`](#게시글-업로드)
 ## 사용자 가져오기
 
 | method | url |
