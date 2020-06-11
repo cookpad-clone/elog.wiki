@@ -172,3 +172,59 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
  }
 ]
 ```
+
+## 게시글 리스트 가져오기
+
+| method | url |
+| --- | --- |
+| GET | `/api/boards` |
+
+### Request cURL
+* curl -X GET http://localhost/api/boards
+
+### Request Query
+| Query Name | value | optional | description |
+| --- | --- | --- | --- |
+| sortType | desc | true | 정렬 |
+### Request Body
+
+### Response
+```json
+{
+ 
+ {
+   "data": {
+     "title" : "string",
+     "content" : "string",
+     "user" : {
+         "id": 0 ,
+         "name" : "string"
+     },
+     "postType" : {
+          "id" : 0
+     },
+     "cntVisitor" : 1111,
+     "cntAccuVisitor" : 11,
+     "tags" : [
+       {
+          "id" : 0 ,
+          "name" : "#string0"
+       },
+       {
+          "id" : 1,
+          "name" : "#string1"
+       },
+       {
+          "id" : 2,
+          "name" : "#string2"
+       }
+     ],
+     "postParent" : {
+         "id": 0
+     }
+
+   }
+ }
+}
+```
+
