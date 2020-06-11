@@ -191,8 +191,6 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
 ### Response
 ```json
 {
- 
- {
    "data": {
      "title" : "string",
      "content" : "string",
@@ -224,7 +222,6 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
      }
 
    }
- }
 }
 ```
 
