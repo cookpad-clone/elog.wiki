@@ -12,8 +12,8 @@
  1. [GET `/api/users/{userId}/boards`](#사용자-게시글-리스트-가져오기)
  2. [GET `/api/boards`](#게시글-리스트-가져오기)
  3. [GET `/api/boards/{boardId}`](#게시글-가져오기)
- 4. [GET `/api/boards/{postParentId}`](#시리즈-게시글-가져오기)
- 5. [GET `/api/boards/{postType}`](#종류별-게시글-리스트-가져오기)
+ 4. [GET `/api/series/{postParentId}/boards`](#시리즈-게시글-가져오기)
+ 5. [GET `/api/type/{postType}/boards`](#종류별-게시글-리스트-가져오기)
  6. [POST `/api/boards`](#게시글-등록)
  7. [DELETE `/api/boards/{boardId}`](#게시글-삭제)
 ## 사용자 가져오기
