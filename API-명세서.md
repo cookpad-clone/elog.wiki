@@ -12,8 +12,8 @@
  1. [GET `/api/users/{userId}/boards`](#사용자-게시글-리스트-가져오기)
  2. [GET `/api/boards`](#게시글-리스트-가져오기)
  3. [GET `/api/boards/{boardId}`](#게시글-가져오기)
- 4. [GET `/api/series/{postParentId}/boards`](#시리즈-게시글-가져오기)
- 5. [GET `/api/type/{postType}/boards`](#종류별-게시글-리스트-가져오기)
+ 4. [GET `/api/boards/series/{postParentId}`](#시리즈-게시글-가져오기)
+ 5. [GET `/api/boards/type/{postType}`](#종류별-게시글-리스트-가져오기)
  6. [POST `/api/boards`](#게시글-등록)
  7. [DELETE `/api/boards/{boardId}`](#게시글-삭제)
 ## 사용자 가져오기
@@ -190,7 +190,8 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
 
 ### Response
 ```json
-{
+[
+  {
    "data": {
      "title" : "string",
      "content" : "string",
@@ -222,7 +223,8 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
      }
 
    }
-}
+  }
+]
 ```
 
 ## 게시글 가져오기
@@ -272,4 +274,58 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
      }
    }
 }
+```
+
+## 시리즈 게시글 가져오기
+
+| method | url |
+| --- | --- |
+| GET | `/api/boards/series/{postParentId}` |
+
+### Request cURL
+* curl -X GET http://localhost/api/boards/1
+
+### Request Query
+| Query Name | value | optional | description |
+| --- | --- | --- | --- |
+| sortType | desc | true | 정렬 |
+
+### Request Body
+
+### Response
+```json
+[
+{
+   "data": {
+     "title" : "string",
+     "content" : "string",
+     "user" : {
+         "id": 0 ,
+         "name" : "string"
+     },
+     "postType" : {
+          "id" : 0
+     },
+     "cntVisitor" : 1111,
+     "cntAccuVisitor" : 11,
+     "tags" : [
+       {
+          "id" : 0 ,
+          "name" : "#string0"
+       },
+       {
+          "id" : 1,
+          "name" : "#string1"
+       },
+       {
+          "id" : 2,
+          "name" : "#string2"
+       }
+     ],
+     "postParent" : {
+         "id": 0
+     }
+   }
+}
+]
 ```
