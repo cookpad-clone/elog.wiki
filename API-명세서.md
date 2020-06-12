@@ -139,6 +139,7 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
 [
  {
    "data": {
+     "id" : 0,
      "title" : "string",
      "content" : "string",
      "user" : {
@@ -383,4 +384,33 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
    }
  }
 ]
+```
+ 6. [POST `/api/boards`](#게시글-등록)
+## 게시글 등록
+
+| method | url |
+| --- | --- |
+| GET | `/api/boards` |
+
+### Request cURL
+* curl -X POST http://localhost/api/boards
+* --header 'Content-Type: application/json'
+* --data-raw '{
+  "name": "haha"
+}'
+
+### Request Query
+
+### Request Body
+Content-Type: application/x-www-form-urlencoded;charset=utf-8
+
+### Response
+```json
+{
+   "data": {
+     "id":0,
+     "createdTime":"string",
+     "modifiedTime":"string"
+   }
+}
 ```
