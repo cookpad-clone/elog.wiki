@@ -414,3 +414,20 @@ Content-Type: application/x-www-form-urlencoded;charset=utf-8
    }
 }
 ```
+
+## 게시글 삭제
+
+| method | url |
+| --- | --- |
+| DELETE | `/api/boards/{boardId}` |
+
+## Request cURL
+
+```shell script
+curl --location --request DELETE 'http://localhost:8080/api/boards/1'
+```
+
+### Request
+
+### Response
+
